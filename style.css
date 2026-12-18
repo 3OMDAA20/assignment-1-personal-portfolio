@@ -1,0 +1,266 @@
+body {
+  background-color: #eef3f9;
+  color: #1f4e8c;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+.parent {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.container {
+  background-color: #2b6cb0;
+  color: white;
+  border-radius: 15px;
+  padding: 45px 30px 35px;
+  text-align: center;
+}
+
+.container header h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.container header p {
+  font-size: 17px;
+  color: #d6e6f7;
+  margin-bottom: 25px;
+}
+
+.container nav.self {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.container nav.self a {
+  text-decoration: none;
+  color: white;
+  border: 1px solid white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.container nav.self a:hover {
+  background-color: white;
+  color: #2b6cb0;
+}
+
+.About,
+.about,
+#skills,
+.experience {
+  background-color: white;
+  border-radius: 15px;
+  padding: 30px;
+}
+
+.About h2,
+.about h2,
+#skills h2,
+.experience h2 {
+  font-size: 22px;
+  color: #123456;
+  border-bottom: 2px solid #2b6cb0;
+  padding-bottom: 10px;
+  margin-bottom: 25px;
+}
+
+.about {
+  display: flow-root;
+}
+
+.about img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  float: left;
+  margin-right: 30px;
+  margin-bottom: 10px;
+  object-fit: cover;
+  border: 3px solid #f0f4f8;
+}
+
+.about p.self {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.about p.font {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.about button {
+  background-color: #2b6cb0;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.about button:hover {
+  background-color: #1a4a80;
+}
+
+#skills p {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+#skills .skills {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+#skills .skills div {
+  background-color: #f4f7fb;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+#skills .skills div h3 {
+  font-size: 16px;
+  color: #123456;
+  margin-bottom: 10px;
+}
+
+#skills .skills div p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+}
+
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.first-project,
+.second-project {
+  border: 1px solid #d5dde8;
+  border-left: 5px solid #2b6cb0;
+  border-radius: 12px;
+  padding: 20px;
+  display: flow-root;
+}
+
+.first-project img,
+.second-project img {
+  float: left;
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  margin-right: 20px;
+  margin-bottom: 10px;
+}
+
+.first-project h3,
+.second-project h3 {
+  font-size: 17px;
+  color: #123456;
+  margin-bottom: 4px;
+}
+
+.first-project h4,
+.second-project h4 {
+  font-size: 15px;
+  color: #2b6cb0;
+  margin-bottom: 4px;
+}
+
+.first-project h5,
+.second-project h5 {
+  font-size: 13px;
+  color: #777;
+  font-weight: normal;
+  margin-bottom: 12px;
+}
+
+.first-project p,
+.second-project p {
+  clear: both;
+  font-size: 15px;
+  color: #555;
+}
+
+.contact.me {
+  background-color: #2b6cb0;
+  color: white;
+  border-radius: 15px;
+  padding: 30px;
+}
+
+.contact.me h1 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.contact.me p {
+  font-size: 15px;
+  color: #d6e6f7;
+  margin-bottom: 18px;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.contact-links a {
+  text-decoration: none;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.contact-links a:hover {
+  text-decoration: underline;
+}
+
+.footer {
+  background-color: #1a4a80;
+  color: #d6e6f7;
+  text-align: center;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.footer h3 {
+  font-size: 14px;
+  font-weight: normal;
+}
+
+@media (max-width: 768px) {
+  #skills .skills {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about img {
+    float: none;
+    display: block;
+    margin: 0 auto 20px;
+  }
+
+  .about {
+    text-align: center;
+  }
+}
